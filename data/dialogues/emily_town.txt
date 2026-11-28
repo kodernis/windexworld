@@ -1,0 +1,7 @@
+Welcome to Windex, traveler!
+
+You are in our town square. The letter G is the guild, where I give out missions.
+The letter B leads to Borin's forge. He buys and sells equipment.
+You can rest and restore HP and mana at the innkeeper (T).
+The portal > at the eastern edge leads into the dungeon.
+Be careful down there, and come back when a mission is finished.
